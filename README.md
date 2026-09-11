@@ -20,10 +20,9 @@ Computer Engineering student at FURG (Rio Grande, Brazil), focused on **embedded
 - Technical seminar on water entry/exit fluid dynamics for the Hydrone team
 - Mentoring new student members on the Hydrone project
 
-## 📊 Stats
+## Open to freelance work
 
-![Ivo's GitHub stats](https://github-readme-stats.vercel.app/api?username=GatoMonocromatico&show_icons=true&theme=tokyonight&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=GatoMonocromatico&layout=compact&theme=tokyonight&hide_border=true)
+Open to freelance projects: ROS2/robotics software, simulation, computer vision, Python/C++ backend & automation. [Reach out on LinkedIn](https://linkedin.com/in/ivo-rasia-910039281).
 
 ## 📫 Contact
 
